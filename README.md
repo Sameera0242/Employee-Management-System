@@ -40,21 +40,8 @@ The system includes different employee types, such as Managers and Developers, w
 
 ## 💻 Sample Output
 
-![image](
+![image](https://github.com/Sameera0242/Employee-Management-System/blob/5d20ed4bef46ff7cb4369549f2f772ecf1d08355/Images/Screenshot%202026-12-24%20213639.png)
 
-## ▶️ How to Run
-
-1. Clone this repository:
-
-   ```bash
-   git clone YOUR_REPOSITORY_URL
-   ```
-
-2. Open the project in IntelliJ IDEA, Eclipse, or VS Code.
-
-3. Make sure all five Java files are in the same source folder.
-
-4. Run `TestEmployee.java`.
 
 ## 🎯 Project Objective
 
@@ -62,8 +49,6 @@ The main objective of this project is to understand and practice Java OOP concep
 
 ## 👨‍💻 Author
 
-Developed as a Java programming practice project.
+Developed as a Object Oriented programming practice project.
 
----
 
-⭐ If you find this project useful, consider giving it a star!
